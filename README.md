@@ -6,16 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Computer+Science+Graduate;AI+%26+Machine+Learning+Enthusiast;AI+Security+Enthusiast;Always+Learning+%26+Creating" alt="Computer Science Graduate • AI, Machine Learning &amp; AI Security" />
 
-<br>
-
-<a href="https://github.com/SajaALfahmi">
-<img src="https://img.shields.io/badge/GitHub-SajaALFahmi-black?style=for-the-badge&amp;logo=github" alt="GitHub profile" />
-</a>
-
-<a href="https://linkedin.com/in/saja-alfahmi">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn" />
-</a>
-
 </div>
 
 ---
