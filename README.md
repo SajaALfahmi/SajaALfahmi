@@ -5,7 +5,6 @@
 ### AI Engineer • Software Engineer • Building Intelligent Products
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Computer+Science+Graduate;AI+%26+Machine+Learning+Enthusiast;AI+Security+Enthusiast;Always+Learning+%26+Creating" alt="Computer Science Graduate • AI, Machine Learning &amp; AI Security" />
-
 </div>
 
 ---
