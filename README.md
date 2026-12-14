@@ -109,12 +109,27 @@ The project implements **Bernoulli Naïve Bayes from scratch**, including probab
 
 # Achievements
 
-| Achievement | Result |
+| Event | Recognition |
 |---|---|
-| 🥇 Hajj Hackathon | **1st Place** |
-| 🥈 Geneva International Exhibition of Inventions 2026 | **Silver Medal** |
-| 🏅 China Delegation | **Honorable Mention** |
-| ITU AI Readiness Hackathon | **Participant / Project Contributor** |
+| ✨ Umm Al-Qura University · Apr 2026 | **University Honor** for representing UQU in Geneva |
+| 🥈 51st International Exhibition of Inventions of Geneva · Mar 2026 | **Silver Medal** for RAQEEB |
+| 🏅 China Delegation · Geneva · Mar 2026 | **Honorable Mention & Special Award** |
+| 🏆 Scientific Forum for Hajj & Umrah Research · Sep 2025 | **Excellence Honor** for our Hajj bus management prototype |
+| 🥇 Hajjathon 3 · 2025 | **1st Place** in the Smart Infrastructure track with RAQEEB |
+| 🏆 Smart Methods · Aug 2025 | **Recognition Trophy** and **5 technical certifications** |
+| 🥉 Softiner Software Engineering Camp · Apr 2025 | **3rd Place** as leader of Team Nebras |
+| 💻 ITU AI Readiness Hackathon | **Project Contributor** on Team QUIZORA |
+
+<details>
+<summary>More about RAQEEB and Team Nebras</summary>
+
+- **RAQEEB in Geneva** — The President of Umm Al-Qura University and Prof. Fahd Al-Zahrani, Vice President for Graduate Studies and Scientific Research, honored our team for representing the university and winning silver.
+
+- **Hajjathon 3** — The Governor of Al-Madinah Region, the Minister of Hajj and Umrah, and the President of Umm Al-Qura University recognized our work on pilgrim transport.
+
+- **Team Nebras** — At the three-day camp run by Umm Al-Qura University's Computer Club, my teammate and I researched how students recover lost items, designed the interface, and built a working campus Lost & Found prototype in Replit.
+
+</details>
 
 ---
 
@@ -124,17 +139,15 @@ The project implements **Bernoulli Naïve Bayes from scratch**, including probab
 
 **Full Stack Robotics Engineer**
 
-*July 2025 – August 2025*
+*June 22 – August 21, 2025*
 
-**420-Hour Training Program**
+**420-Hour Summer Training Program**
 
-Gained hands-on experience across multiple technical areas:
-
-- Electronics & IoT
-- Web Development
-- Natural Language Processing
-- Robotics & AI
+- Electronics Power Systems & Internet of Things (IoT)
+- Web Development & Natural Language Processing (NLP)
+- Robotics & Artificial Intelligence
 - Mechanical Design
+- Full Stack Robotics Engineering
 
 ---
 
